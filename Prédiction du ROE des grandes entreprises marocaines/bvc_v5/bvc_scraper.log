@@ -1,0 +1,1143 @@
+13:36:58 [INFO] ============================================================
+13:36:58 [INFO]   BVC Scraper v5.1 — cache + retry + webdriver-manager
+13:36:58 [INFO]   Mode: cache activé (7j)
+13:36:58 [INFO]   Filtre: années < 2026 uniquement
+13:36:58 [INFO] ============================================================
+13:36:58 [INFO] 🔍 Scraping Attijariwafa Bank (ATW)...
+13:36:58 [INFO]     [CACHE] BCP chargé (0j)
+13:36:58 [INFO]     [CACHE] Bank of Africa chargé (0j)
+13:36:58 [INFO]     [CACHE] CIH Bank chargé (0j)
+13:36:58 [INFO] 🔍 Scraping Saham Assurance (SAH)...
+13:36:58 [INFO] 🔍 Scraping Atlanta (ATL)...
+13:36:58 [INFO] 🔍 Scraping Wafa Assurance (WAA)...
+13:36:58 [INFO]     [CACHE] BMCI chargé (0j)
+13:36:58 [INFO]     [CACHE] Crédit du Maroc chargé (0j)
+13:36:58 [INFO] 🔍 Scraping Ciments du Maroc (CIM)...
+13:36:58 [INFO] 🔍 Scraping Aluminium du Maroc (ALM)...
+13:36:58 [INFO]     [CACHE] Maroc Telecom chargé (0j)
+13:36:58 [INFO]     [CACHE] LafargeHolcim Maroc chargé (0j)
+13:36:58 [INFO] 🔍 Scraping Colorado (COL)...
+13:36:58 [INFO]     [CACHE] Sonasid chargé (0j)
+13:36:58 [INFO] 🔍 Scraping Managem (MNG)...
+13:37:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAHAM-ASSURANCE-6492369%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FALUMINIUM-DU-MAROC-6498316%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMANAGEM-6492196%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCIMENTS-DU-MAROC-6491748%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FWAFA-ASSURANCE-6492368%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATLANTA-6492370%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:41 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:37:41 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCOLORADO-6498317%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATTIJARIWAFA-BANK-6491741%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:37:42 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:37:42 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:37:43 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:37:43 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:37:44 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:37:44 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:37:44 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:37:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAHAM-ASSURANCE-6492369%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:37:50 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:37:51 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCOLORADO-6498317%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:37:52 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:37:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsaham-assurance-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:37:54 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:37:56 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsaham-assurance-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:37:56 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:37:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcolorado-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:37:58 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:37:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsaham-assurance-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:37:58 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:37:58 [INFO]     [BVC] Tentative pour Saham Assurance (ISIN: MA0000010951)
+13:38:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcolorado-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:38:00 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:38:02 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcolorado-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:38:02 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:38:02 [INFO]     [BVC] Tentative pour Colorado (ISIN: MA0000010969)
+13:38:10 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCIMENTS-DU-MAROC-6491748%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:38:11 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:38:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FWAFA-ASSURANCE-6492368%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:38:13 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:38:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMANAGEM-6492196%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:38:23 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:38:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010969&render=true "HTTP/1.1 404 Not Found"
+13:38:31 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:38:34 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:38:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010951&render=true "HTTP/1.1 404 Not Found"
+13:38:35 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:38:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCIMENTS-DU-MAROC-6491748%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:38:54 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:39:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATLANTA-6492370%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:39:01 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:39:04 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCIMENTS-DU-MAROC-6491748%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:39:04 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:05 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:39:05 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:39:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATLANTA-6492370%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:39:08 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FWAFA-ASSURANCE-6492368%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:39:14 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:15 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:39:15 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:39:16 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FALUMINIUM-DU-MAROC-6498316%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:39:16 [WARNING]     [MS/financials] ⚠️  Page bot-check détectée — skip
+13:39:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATTIJARIWAFA-BANK-6491741%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:39:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010969&render=true "HTTP/1.1 500 Internal Server Error"
+13:39:19 [INFO] 🔍 Scraping SMI (SMI)...
+13:39:20 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:39:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FALUMINIUM-DU-MAROC-6498316%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:39:21 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMANAGEM-6492196%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:39:23 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010951&render=true "HTTP/1.1 404 Not Found"
+13:39:24 [INFO] 🔍 Scraping Zellidja (ZLD)...
+13:39:25 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATTIJARIWAFA-BANK-6491741%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:39:26 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATLANTA-6492370%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:39:36 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FWAFA-ASSURANCE-6492368%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:39:46 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:39:54 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:40:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOCIETE-METALLURGIQUE-D-I-6498318%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:40:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:40:08 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:40:09 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:40:11 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:40:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FWAFA-ASSURANCE-6492368%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:40:14 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:40:14 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:40:17 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:40:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fwafa-assurance-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:20 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fwafa-assurance-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:22 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fwafa-assurance-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:24 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:24 [INFO]     [BVC] Tentative pour Wafa Assurance (ISIN: MA0000010928)
+13:40:29 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:40:29 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:40:34 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fatlanta-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:34 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:36 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fatlanta-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:36 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fatlanta-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:37 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:37 [INFO]     [BVC] Tentative pour Atlanta (ISIN: MA0000011082)
+13:40:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMANAGEM-6492196%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:40:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FATTIJARIWAFA-BANK-6491741%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:40:46 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:40:47 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010928&render=true "HTTP/1.1 404 Not Found"
+13:40:48 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:40:48 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:40:48 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:40:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fattijariwafa-bank-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:53 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmanagem-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:53 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fciments-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:53 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011082&render=true "HTTP/1.1 404 Not Found"
+13:40:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fattijariwafa-bank-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:55 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmanagem-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:55 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:40:56 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fciments-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:56 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:56 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:40:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fattijariwafa-bank-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:57 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:57 [INFO]     [BVC] Tentative pour Attijariwafa Bank (ISIN: MA0000010993)
+13:40:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fciments-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:40:58 [WARNING]     [investing] Tentative 3 échouée pour Ciments du Maroc: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fciments-du-maroc-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:40:58 [INFO]     [BVC] Tentative pour Ciments du Maroc (ISIN: MA0000010837)
+13:40:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmanagem-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:40:58 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:40:58 [INFO]     [BVC] Tentative pour Managem (ISIN: MA0000011058)
+13:40:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FALUMINIUM-DU-MAROC-6498316%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:40:59 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:41:00 [WARNING]     [MS/ratios] ⚠️  Page bot-check détectée — skip
+13:41:02 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faluminium-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:41:02 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:41:04 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faluminium-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:41:04 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:41:06 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faluminium-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:41:06 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:41:06 [INFO]     [BVC] Tentative pour Aluminium du Maroc (ISIN: MA0000010753)
+13:41:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010928&render=true "HTTP/1.1 404 Not Found"
+13:41:09 [INFO]     [CACHE] Cosumar chargé (0j)
+13:41:09 [INFO] 🔍 Scraping Centrale Danone (DAN)...
+13:41:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:41:32 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:41:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011058&render=true "HTTP/1.1 404 Not Found"
+13:41:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCENTRALE-DANONE-6498306%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:41:40 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:41:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010993&render=true "HTTP/1.1 404 Not Found"
+13:41:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:41:44 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:41:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011082&render=true "HTTP/1.1 404 Not Found"
+13:41:45 [INFO] 🔍 Scraping Lesieur Cristal (LES)...
+13:41:50 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:41:50 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:41:52 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:41:52 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:41:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010993&render=true "HTTP/1.1 404 Not Found"
+13:41:53 [INFO] 🔍 Scraping Dari Couspate (DRC)...
+13:41:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010837&render=true "HTTP/1.1 500 Internal Server Error"
+13:41:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010753&render=true "HTTP/1.1 404 Not Found"
+13:41:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOCIETE-METALLURGIQUE-D-I-6498318%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:41:59 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:42:04 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011058&render=true "HTTP/1.1 404 Not Found"
+13:42:04 [INFO] 🔍 Scraping Mutandis (MUT)...
+13:42:11 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010753&render=true "HTTP/1.1 404 Not Found"
+13:42:11 [INFO] 🔍 Scraping Unimer (UNM)...
+13:42:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLESIEUR-CRISTAL-6498307%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:42:14 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:42:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLESIEUR-CRISTAL-6498307%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:42:23 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:42:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FZELLIDJA-6498319%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:42:25 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:42:28 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flesieur-cristal-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:42:28 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:42:29 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:42:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDARI-COUSPATE-6498308%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:42:30 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:42:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flesieur-cristal-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:42:31 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:42:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fzellidja-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:42:31 [WARNING]     [investing] Tentative 1 échouée pour Zellidja: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fzellidja-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:42:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flesieur-cristal-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:42:33 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:42:33 [INFO]     [BVC] Tentative pour Lesieur Cristal (ISIN: MA0000012031)
+13:42:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fzellidja-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:42:35 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:42:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCENTRALE-DANONE-6498306%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+13:42:37 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCENTRALE-DANONE-6498306%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+13:42:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010837&render=true "HTTP/1.1 404 Not Found"
+13:42:37 [INFO] 🔍 Scraping Oulmes (OUL)...
+13:42:37 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:42:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fzellidja-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:42:38 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:42:38 [INFO]     [BVC] Tentative pour Zellidja (ISIN: MA0000010571)
+13:42:46 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FUNIMER-6498309%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:42:47 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCENTRALE-DANONE-6498306%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:42:47 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:42:47 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:42:48 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:42:48 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:42:50 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:42:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FUNIMER-6498309%2Fratios%2F&render=false "HTTP/1.1 499 unknown"
+13:42:53 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FUNIMER-6498309%2Fratios%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:42:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012031&render=true "HTTP/1.1 404 Not Found"
+13:42:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+13:42:54 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:42:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FUNIMER-6498309%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:42:58 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FUNIMER-6498309%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:43:02 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+13:43:02 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+13:43:02 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:43:10 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010571&render=true "HTTP/1.1 404 Not Found"
+13:43:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLES-EAUX-MINERALES-D-OULM-6498310%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:43:16 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:43:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:43:19 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:43:21 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:43:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLES-EAUX-MINERALES-D-OULM-6498310%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:43:23 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:43:29 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fles-eaux-minerales-d-oulmes-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:29 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fles-eaux-minerales-d-oulmes-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:30 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012031&render=true "HTTP/1.1 404 Not Found"
+13:43:32 [INFO] 🔍 Scraping Brasseries du Maroc (BRM)...
+13:43:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fles-eaux-minerales-d-oulmes-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:32 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:32 [INFO]     [BVC] Tentative pour Oulmes (ISIN: MA0000010415)
+13:43:36 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOCIETE-METALLURGIQUE-D-I-6498318%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:43:37 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:43:38 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:43:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsmi-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:42 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsmi-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:44 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010415&render=true "HTTP/1.1 404 Not Found"
+13:43:46 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsmi-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:46 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:46 [INFO]     [BVC] Tentative pour SMI (ISIN: MA0000010696)
+13:43:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMUTANDIS-SCA-48769399%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:43:49 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:43:50 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:43:50 [WARNING]     [MS/ratios] Pas de HTML après retries
+13:43:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Funimer-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:52 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDARI-COUSPATE-6498308%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:43:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Funimer-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:54 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010571&render=true "HTTP/1.1 404 Not Found"
+13:43:55 [INFO] 🔍 Scraping TotalEnergies Maroc (TTE)...
+13:43:55 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:43:56 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Funimer-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:43:56 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:43:56 [INFO]     [BVC] Tentative pour Unimer (ISIN: MA0000011579)
+13:43:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBRASSERIES-DU-MAROC-6498311%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+13:43:58 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBRASSERIES-DU-MAROC-6498311%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:44:01 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDARI-COUSPATE-6498308%2Fratios%2F&render=false "HTTP/1.1 499 unknown"
+13:44:01 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDARI-COUSPATE-6498308%2Fratios%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:44:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDARI-COUSPATE-6498308%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:44:08 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDARI-COUSPATE-6498308%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:44:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FCENTRALE-DANONE-6498306%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:44:23 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:44:28 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcentrale-danone-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:44:28 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:44:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcentrale-danone-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:44:31 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:44:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcentrale-danone-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:44:33 [WARNING]     [investing] Tentative 3 échouée pour Centrale Danone: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fcentrale-danone-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:44:33 [INFO]     [BVC] Tentative pour Centrale Danone (ISIN: MA0000012049)
+13:44:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010696&render=true "HTTP/1.1 404 Not Found"
+13:44:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTOTALENERGIES-MARKETING-M-18873030%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:44:39 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:44:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011579&render=true "HTTP/1.1 404 Not Found"
+13:44:41 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010415&render=true "HTTP/1.1 500 Internal Server Error"
+13:44:41 [INFO] 🔍 Scraping Afriquia Gaz (AFG)...
+13:44:42 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:44:43 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:44:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTOTALENERGIES-MARKETING-M-18873030%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+13:44:44 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTOTALENERGIES-MARKETING-M-18873030%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:44:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmutandis-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:44:48 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:44:48 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:44:50 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmutandis-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:44:50 [WARNING]     [investing] Tentative 2 échouée pour Mutandis: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmutandis-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:44:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmutandis-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:44:54 [WARNING]     [investing] Tentative 3 échouée pour Mutandis: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmutandis-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:44:54 [INFO]     [BVC] Tentative pour Mutandis (ISIN: MA0000012353)
+13:45:00 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:45:00 [WARNING]     [MS/ratios] Pas de HTML après retries
+13:45:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011579&render=true "HTTP/1.1 404 Not Found"
+13:45:00 [INFO] 🔍 Scraping Samir (SAM)...
+13:45:02 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdari-couspate-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:45:02 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:45:04 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdari-couspate-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:45:04 [WARNING]     [investing] Tentative 2 échouée pour Dari Couspate: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdari-couspate-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:45:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdari-couspate-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:45:09 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:45:09 [INFO]     [BVC] Tentative pour Dari Couspate (ISIN: MA0000012163)
+13:45:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTOTALENERGIES-MARKETING-M-18873030%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:45:11 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:45:11 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010696&render=true "HTTP/1.1 404 Not Found"
+13:45:11 [INFO] 🔍 Scraping Taqa Morocco (TQM)...
+13:45:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIQUIA-GAZ-6492193%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:45:16 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:45:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBRASSERIES-DU-MAROC-6498311%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:45:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012049&render=true "HTTP/1.1 404 Not Found"
+13:45:19 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:45:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012163&render=true "HTTP/1.1 404 Not Found"
+13:45:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTOTALENERGIES-MARKETING-M-18873030%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:45:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012163&render=true "HTTP/1.1 499 unknown"
+13:45:21 [INFO] 🔍 Scraping Marsa Maroc (MSA)...
+13:45:22 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:45:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBRASSERIES-DU-MAROC-6498311%2Fratios%2F&render=false "HTTP/1.1 499 unknown"
+13:45:24 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBRASSERIES-DU-MAROC-6498311%2Fratios%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:45:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:45:40 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:45:50 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012353&render=true "HTTP/1.1 500 Internal Server Error"
+13:45:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTAQA-MOROCCO-15222049%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:45:56 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:46:01 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSODEP-MARSA-MAROC-30403332%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:46:02 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:46:03 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012049&render=true "HTTP/1.1 404 Not Found"
+13:46:03 [INFO] 🔍 Scraping Timar (TIM)...
+13:46:06 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012353&render=true "HTTP/1.1 404 Not Found"
+13:46:06 [INFO] 🔍 Scraping Lydec (LYD)...
+13:46:07 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:46:12 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:46:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:46:13 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:46:15 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:46:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTAQA-MOROCCO-15222049%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:46:23 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:46:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSODEP-MARSA-MAROC-30403332%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:46:32 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:46:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTIMAR-6498313%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+13:46:35 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTIMAR-6498313%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:46:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLYDEC-6492360%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:46:49 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:46:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:46:53 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:46:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTAQA-MOROCCO-15222049%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:46:57 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:46:59 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:46:59 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:47:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBRASSERIES-DU-MAROC-6498311%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:47:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:47:02 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:47:02 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:47:04 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:47:04 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:47:06 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIQUIA-GAZ-6492193%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:47:07 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:47:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fbrasseries-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:47:07 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:47:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:47:08 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:47:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fbrasseries-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:47:09 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:47:10 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftotal-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:47:10 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:47:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftotal-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:47:12 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:47:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fbrasseries-du-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:47:12 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:47:12 [INFO]     [BVC] Tentative pour Brasseries du Maroc (ISIN: MA0000010647)
+13:47:14 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftotal-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:47:14 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:47:14 [INFO]     [BVC] Tentative pour TotalEnergies Maroc (ISIN: MA0000010621)
+13:47:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTAQA-MOROCCO-15222049%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:47:16 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:47:23 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:47:23 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:47:26 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:47:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010647&render=true "HTTP/1.1 404 Not Found"
+13:47:29 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSODEP-MARSA-MAROC-30403332%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:47:29 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:47:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIQUIA-GAZ-6492193%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:47:34 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:47:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010621&render=true "HTTP/1.1 404 Not Found"
+13:47:39 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:47:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTAQA-MOROCCO-15222049%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:47:54 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:47:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSAMIR-6498312%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:47:56 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:47:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010621&render=true "HTTP/1.1 404 Not Found"
+13:47:58 [INFO] 🔍 Scraping Label Vie (LBV)...
+13:48:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010647&render=true "HTTP/1.1 404 Not Found"
+13:48:00 [INFO] 🔍 Scraping Fenié Brossette (FNB)...
+13:48:01 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsamir-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:01 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:01 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSODEP-MARSA-MAROC-30403332%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:48:02 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:48:03 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsamir-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:03 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsamir-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:05 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:05 [INFO]     [BVC] Tentative pour Samir (ISIN: MA0000010688)
+13:48:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIQUIA-GAZ-6492193%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:48:14 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:48:18 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:48:18 [WARNING]     [MS/financials] Pas de HTML après retries
+13:48:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010688&render=true "HTTP/1.1 404 Not Found"
+13:48:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fafriquia-gaz-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:20 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fafriquia-gaz-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:22 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTAQA-MOROCCO-15222049%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:48:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTIMAR-6498313%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:48:24 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:48:24 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:48:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fafriquia-gaz-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:24 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:24 [INFO]     [BVC] Tentative pour Afriquia Gaz (ISIN: MA0000010787)
+13:48:29 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftaqa-morocco-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:29 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftaqa-morocco-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:31 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLABEL-VIE-6498522%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:48:32 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:48:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FFENIE-BROSSETTE-6498314%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:48:33 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:48:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftaqa-morocco-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:33 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:33 [INFO]     [BVC] Tentative pour Taqa Morocco (ISIN: MA0000012130)
+13:48:33 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:48:33 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:48:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSODEP-MARSA-MAROC-30403332%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:48:39 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:48:43 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLYDEC-6492360%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:48:43 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FFENIE-BROSSETTE-6498314%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:48:43 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:48:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsodep-marsa-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:44 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:44 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:48:46 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsodep-marsa-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:46 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsodep-marsa-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:48:48 [WARNING]     [investing] Tentative 3 échouée pour Marsa Maroc: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsodep-marsa-maroc-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:48:48 [INFO]     [BVC] Tentative pour Marsa Maroc (ISIN: MA0000012247)
+13:48:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012247&render=true "HTTP/1.1 499 unknown"
+13:48:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ffenie-brossette-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:48 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:50 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ffenie-brossette-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:48:50 [WARNING]     [investing] Tentative 2 échouée pour Fenié Brossette: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ffenie-brossette-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:48:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010787&render=true "HTTP/1.1 404 Not Found"
+13:48:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010688&render=true "HTTP/1.1 404 Not Found"
+13:48:53 [INFO] 🔍 Scraping Auto Hall (ATH)...
+13:48:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ffenie-brossette-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:48:54 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:48:54 [INFO]     [BVC] Tentative pour Fenié Brossette (ISIN: MA0000010928)
+13:48:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTIMAR-6498313%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:48:59 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:49:03 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLABEL-VIE-6498522%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:49:03 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:49:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012247&render=true "HTTP/1.1 404 Not Found"
+13:49:05 [INFO] 🔍 Scraping Auto Nejma (AUTO)...
+13:49:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012130&render=true "HTTP/1.1 404 Not Found"
+13:49:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010787&render=true "HTTP/1.1 404 Not Found"
+13:49:08 [INFO]     [CACHE] Alliances chargé (0j)
+13:49:08 [INFO] 🔍 Scraping Addoha (ADH)...
+13:49:11 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010928&render=true "HTTP/1.1 404 Not Found"
+13:49:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLYDEC-6492360%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:49:18 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:49:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-HALL-6492363%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:49:20 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:49:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTIMAR-6498313%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:49:31 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:49:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012130&render=true "HTTP/1.1 404 Not Found"
+13:49:35 [INFO] 🔍 Scraping Aradei Capital (ARD)...
+13:49:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-NEJMA-6498315%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:49:36 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:49:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftimar-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:49:37 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:49:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDOUJA-PROMOTION-GROUPE-AD-6498267%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:49:39 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:49:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftimar-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:49:39 [WARNING]     [investing] Tentative 2 échouée pour Timar: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftimar-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:49:43 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftimar-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:49:43 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:49:43 [INFO]     [BVC] Tentative pour Timar (ISIN: MA0000011249)
+13:49:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010928&render=true "HTTP/1.1 404 Not Found"
+13:49:49 [INFO] 🔍 Scraping Résidences Dar Saada (RDS)...
+13:49:56 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:49:56 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:49:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FARADEI-CAPITAL-116346618%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+13:49:59 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FARADEI-CAPITAL-116346618%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:50:03 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLABEL-VIE-6498522%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:50:04 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:50:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDOUJA-PROMOTION-GROUPE-AD-6498267%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:50:10 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:50:11 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:50:11 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:50:12 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:50:14 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRESIDENCES-DAR-SAADA-14910937%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+13:50:14 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRESIDENCES-DAR-SAADA-14910937%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:50:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flydec-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:50:17 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:50:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flydec-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:50:19 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:50:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flydec-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:50:21 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:50:21 [INFO]     [BVC] Tentative pour Lydec (ISIN: MA0000011504)
+13:50:27 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:50:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011249&render=true "HTTP/1.1 404 Not Found"
+13:50:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FLABEL-VIE-6498522%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:50:32 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:50:50 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:50:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011504&render=true "HTTP/1.1 404 Not Found"
+13:50:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011249&render=true "HTTP/1.1 404 Not Found"
+13:50:52 [INFO] 🔍 Scraping Balima (BAL)...
+13:51:01 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:51:02 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:51:04 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:51:04 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:51:04 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:51:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDOUJA-PROMOTION-GROUPE-AD-6498267%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:51:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-HALL-6492363%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:51:14 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:51:14 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:51:18 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:51:18 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:51:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBALIMA-6498430%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:51:22 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:51:24 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:51:25 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:51:26 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-NEJMA-6498315%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:51:26 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:51:29 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FBALIMA-6498430%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:51:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flabel-vie-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:51:30 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:51:30 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:51:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flabel-vie-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:51:32 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:51:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Flabel-vie-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:51:34 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:51:34 [INFO]     [BVC] Tentative pour Label Vie (ISIN: MA0000011694)
+13:51:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fbalima-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:51:35 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:51:36 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fbalima-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:51:36 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:51:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fbalima-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:51:38 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:51:38 [INFO]     [BVC] Tentative pour Balima (ISIN: MA0000010779)
+13:51:42 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:51:42 [WARNING]     [MS/financials] Pas de HTML après retries
+13:51:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDOUJA-PROMOTION-GROUPE-AD-6498267%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:51:45 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:51:46 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FARADEI-CAPITAL-116346618%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:51:46 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:51:47 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011504&render=true "HTTP/1.1 500 Internal Server Error"
+13:51:47 [INFO] 🔍 Scraping Immocapital (IMC)...
+13:51:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FARADEI-CAPITAL-116346618%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:51:52 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FARADEI-CAPITAL-116346618%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:51:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-HALL-6492363%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:51:54 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:51:56 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:51:56 [WARNING]     [MS/financials] Pas de HTML après retries
+13:52:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRESIDENCES-DAR-SAADA-14910937%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:52:06 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:52:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011694&render=true "HTTP/1.1 404 Not Found"
+13:52:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FIMMOCAPITAL-6498431%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+13:52:13 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FIMMOCAPITAL-6498431%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:52:16 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:52:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDOUJA-PROMOTION-GROUPE-AD-6498267%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:52:18 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:52:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faddoha-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:22 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:25 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faddoha-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:25 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faddoha-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:27 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:27 [INFO]     [BVC] Tentative pour Addoha (ISIN: MA0000011512)
+13:52:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011694&render=true "HTTP/1.1 404 Not Found"
+13:52:32 [INFO] 🔍 Scraping Eqdom (EQD)...
+13:52:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FARADEI-CAPITAL-116346618%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:52:34 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:52:35 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010779&render=true "HTTP/1.1 500 Internal Server Error"
+13:52:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faradei-capital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:39 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:41 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faradei-capital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:41 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Faradei-capital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:44 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:44 [INFO]     [BVC] Tentative pour Aradei Capital (ISIN: MA0000012437)
+13:52:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-HALL-6492363%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:52:45 [WARNING]     [MS/ratios] ⚠️  Page bot-check détectée — skip
+13:52:46 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRESIDENCES-DAR-SAADA-14910937%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:52:47 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:52:47 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-hall-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:47 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-hall-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:52:49 [WARNING]     [investing] Tentative 2 échouée pour Auto Hall: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-hall-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:52:51 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011512&render=true "HTTP/1.1 404 Not Found"
+13:52:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-hall-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:52:54 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:52:54 [INFO]     [BVC] Tentative pour Auto Hall (ISIN: MA0000010910)
+13:52:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FIMMOCAPITAL-6498431%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:52:58 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:53:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FEQDOM-6492364%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:53:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAUTO-NEJMA-6498315%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:53:01 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:53:01 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:53:04 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012437&render=true "HTTP/1.1 404 Not Found"
+13:53:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010779&render=true "HTTP/1.1 404 Not Found"
+13:53:05 [INFO]     [CACHE] Salafin chargé (0j)
+13:53:05 [INFO] 🔍 Scraping Maghrebail (MGB)...
+13:53:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-nejma-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:53:07 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:53:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-nejma-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:53:09 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:53:11 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fauto-nejma-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:53:11 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:53:11 [INFO]     [BVC] Tentative pour Auto Nejma (ISIN: MA0000010761)
+13:53:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010910&render=true "HTTP/1.1 404 Not Found"
+13:53:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012437&render=true "HTTP/1.1 404 Not Found"
+13:53:33 [INFO] 🔍 Scraping Maroc Leasing (MAL)...
+13:53:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREBAIL-6498432%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:53:38 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:53:39 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010910&render=true "HTTP/1.1 404 Not Found"
+13:53:39 [INFO] 🔍 Scraping Diac Salaf (DIA)...
+13:53:40 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:53:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011512&render=true "HTTP/1.1 404 Not Found"
+13:53:40 [INFO] 🔍 Scraping Taslif (TAL)...
+13:53:41 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:53:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FEQDOM-6492364%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:53:43 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:53:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fresidences-dar-saada-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:53:45 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:53:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fresidences-dar-saada-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:53:48 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:53:50 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:53:50 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fresidences-dar-saada-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:53:50 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:53:50 [INFO]     [BVC] Tentative pour Résidences Dar Saada (ISIN: MA0000012254)
+13:53:51 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:53:56 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FIMMOCAPITAL-6498431%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:53:57 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:54:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAROC-LEASING-6498433%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:54:06 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:54:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012254&render=true "HTTP/1.1 404 Not Found"
+13:54:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010761&render=true "HTTP/1.1 500 Internal Server Error"
+13:54:11 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREBAIL-6498432%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:54:11 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:54:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTASLIF-6498435%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:54:13 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:54:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDIAC-SALAF-6498434%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:54:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAROC-LEASING-6498433%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:54:16 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:54:16 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:54:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREBAIL-6498432%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+13:54:19 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREBAIL-6498432%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+13:54:20 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:54:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaroc-leasing-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:54:22 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:54:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTASLIF-6498435%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:54:24 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:54:25 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaroc-leasing-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:54:25 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:54:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaroc-leasing-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:54:27 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:54:27 [INFO]     [BVC] Tentative pour Maroc Leasing (ISIN: MA0000010605)
+13:54:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREBAIL-6498432%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:54:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010605&render=true "HTTP/1.1 499 unknown"
+13:54:28 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:54:29 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftaslif-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:54:29 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:54:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FIMMOCAPITAL-6498431%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:54:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftaslif-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:54:31 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:54:31 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:54:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010761&render=true "HTTP/1.1 404 Not Found"
+13:54:32 [INFO]     [CACHE] HPS chargé (0j)
+13:54:32 [INFO] 🔍 Scraping Disway (DWY)...
+13:54:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftaslif-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:54:33 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:54:33 [INFO]     [BVC] Tentative pour Taslif (ISIN: MA0000011272)
+13:54:34 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012254&render=true "HTTP/1.1 404 Not Found"
+13:54:34 [INFO]     [CACHE] Microdata chargé (0j)
+13:54:34 [INFO] 🔍 Scraping M2M Group (M2M)...
+13:54:37 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:54:37 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:54:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDIAC-SALAF-6498434%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:54:46 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:54:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FEQDOM-6492364%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:54:50 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:54:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FEQDOM-6492364%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:54:55 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FEQDOM-6492364%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+13:55:06 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011272&render=true "HTTP/1.1 404 Not Found"
+13:55:08 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FM2M-GROUP-6492198%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:55:09 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:55:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDISWAY-6498429%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:55:10 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:55:16 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FM2M-GROUP-6492198%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:55:17 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:55:18 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:55:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010605&render=true "HTTP/1.1 404 Not Found"
+13:55:20 [INFO] 🔍 Scraping Involys (INV)...
+13:55:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011272&render=true "HTTP/1.1 404 Not Found"
+13:55:20 [INFO] 🔍 Scraping S2M (S2M)...
+13:55:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fm2m-group-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:22 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FEQDOM-6492364%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:55:23 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:55:25 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fm2m-group-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:25 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:26 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:55:26 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:55:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fm2m-group-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:27 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:27 [INFO]     [BVC] Tentative pour M2M Group (ISIN: MA0000011819)
+13:55:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Feqdom-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:30 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fimmocapital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:32 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Feqdom-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:33 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:34 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fimmocapital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:34 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:36 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Feqdom-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:36 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:36 [INFO]     [BVC] Tentative pour Eqdom (ISIN: MA0000010738)
+13:55:37 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fimmocapital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:37 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:37 [INFO]     [BVC] Tentative pour Immocapital (ISIN: MA0000010564)
+13:55:38 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:55:39 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:55:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREBAIL-6498432%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:55:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDIAC-SALAF-6498434%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:55:46 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:55:46 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:55:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010738&render=true "HTTP/1.1 404 Not Found"
+13:55:50 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FINVOLYS-6498436%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:55:51 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:55:51 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FS2M-6498437%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:55:51 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010564&render=true "HTTP/1.1 404 Not Found"
+13:55:51 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:55:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghrebail-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:52 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghrebail-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:53 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghrebail-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:55:55 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:55:55 [INFO]     [BVC] Tentative pour Maghrebail (ISIN: MA0000010522)
+13:56:00 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:56:02 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011819&render=true "HTTP/1.1 404 Not Found"
+13:56:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010738&render=true "HTTP/1.1 404 Not Found"
+13:56:05 [INFO] 🔍 Scraping Sothema (SOT)...
+13:56:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDIAC-SALAF-6498434%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:56:18 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:56:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010564&render=true "HTTP/1.1 404 Not Found"
+13:56:27 [INFO] 🔍 Scraping Pharmaceutique Maghreb (PPM)...
+13:56:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FS2M-6498437%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:56:32 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:56:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOTHEMA-6498438%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:56:34 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:56:41 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+13:56:43 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011819&render=true "HTTP/1.1 404 Not Found"
+13:56:43 [INFO] 🔍 Scraping Akdital (AKT)...
+13:56:49 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDIAC-SALAF-6498434%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:56:51 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:56:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010522&render=true "HTTP/1.1 500 Internal Server Error"
+13:56:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOPROPHA-6498439%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:56:53 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:56:54 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:56:54 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:56:56 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdiac-salaf-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:56:56 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:56:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdiac-salaf-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:56:58 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:57:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdiac-salaf-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:57:00 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:57:00 [INFO]     [BVC] Tentative pour Diac Salaf (ISIN: MA0000011132)
+13:57:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDISWAY-6498429%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:57:06 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:57:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOPROPHA-6498439%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:57:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOTHEMA-6498438%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:57:09 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:57:09 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:57:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsopropha-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:57:13 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:57:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsopropha-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:57:15 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:57:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsopropha-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:57:17 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:57:17 [INFO]     [BVC] Tentative pour Pharmaceutique Maghreb (ISIN: MA0000010746)
+13:57:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010746&render=true "HTTP/1.1 499 unknown"
+13:57:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010746&render=true "HTTP/1.1 499 unknown"
+13:57:18 [INFO]     [CACHE] Snep chargé (0j)
+13:57:18 [INFO] 🔍 Scraping Maghreb Oxygène (MOX)...
+13:57:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:57:20 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:57:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011132&render=true "HTTP/1.1 404 Not Found"
+13:57:24 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:57:24 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:57:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FS2M-6498437%2Fratios%2F&render=false "HTTP/1.1 499 unknown"
+13:57:30 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FS2M-6498437%2Fratios%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:57:32 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDISWAY-6498429%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:57:32 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:57:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FINVOLYS-6498436%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:57:34 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:57:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010522&render=true "HTTP/1.1 404 Not Found"
+13:57:40 [INFO] 🔍 Scraping DLM (DLM)...
+13:57:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011132&render=true "HTTP/1.1 404 Not Found"
+13:57:40 [INFO] 🔍 Scraping Stokvis Nord Afrique (SNA)...
+13:57:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:57:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FINVOLYS-6498436%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:57:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREB-OXYGENE-6498440%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:57:48 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:57:49 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:57:50 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:58:00 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDISWAY-6498429%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:58:01 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:58:01 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+13:58:02 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:58:03 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMAGHREB-OXYGENE-6498440%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:58:04 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:58:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdisway-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:07 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTOKVIS-NORD-AFRIQUE-6498442%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+13:58:07 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTOKVIS-NORD-AFRIQUE-6498442%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+13:58:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdisway-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:58:09 [WARNING]     [investing] Tentative 2 échouée pour Disway: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdisway-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:58:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghreb-oxygene-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:58:09 [WARNING]     [investing] Tentative 1 échouée pour Maghreb Oxygène: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghreb-oxygene-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:58:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDELATTRE-LEVIVIER-MAROC-6498441%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:58:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOTHEMA-6498438%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:58:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdisway-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:13 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:13 [INFO]     [BVC] Tentative pour Disway (ISIN: MA0000010886)
+13:58:13 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghreb-oxygene-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:13 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:15 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:58:15 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:58:16 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmaghreb-oxygene-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:16 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:16 [INFO]     [BVC] Tentative pour Maghreb Oxygène (ISIN: MA0000010530)
+13:58:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:58:19 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+13:58:20 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:58:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FDELATTRE-LEVIVIER-MAROC-6498441%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:58:23 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:58:26 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010886&render=true "HTTP/1.1 404 Not Found"
+13:58:27 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:58:27 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:58:29 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdlm-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:29 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdlm-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:31 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:33 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fdlm-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:33 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:33 [INFO]     [BVC] Tentative pour DLM (ISIN: MA0000011413)
+13:58:34 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTOKVIS-NORD-AFRIQUE-6498442%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+13:58:35 [INFO]     [MS/financials] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:58:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010530&render=true "HTTP/1.1 404 Not Found"
+13:58:40 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+13:58:48 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTOKVIS-NORD-AFRIQUE-6498442%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+13:58:49 [INFO]     [MS/ratios] ✓ années : [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+13:58:51 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010886&render=true "HTTP/1.1 404 Not Found"
+13:58:51 [INFO] 🔍 Scraping Afric Industries (AFI)...
+13:58:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:58:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstokvis-nord-afrique-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:53 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:54 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:58:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstokvis-nord-afrique-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:58:55 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:58:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSOTHEMA-6498438%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+13:58:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstokvis-nord-afrique-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+13:58:58 [WARNING]     [investing] Tentative 3 échouée pour Stokvis Nord Afrique: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstokvis-nord-afrique-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+13:58:58 [INFO]     [BVC] Tentative pour Stokvis Nord Afrique (ISIN: MA0000010720)
+13:58:58 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+13:59:01 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+13:59:01 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAKDITAL-146603766%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+13:59:01 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:59:07 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fakdital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:07 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fakdital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:09 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:11 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fakdital-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:11 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:11 [INFO]     [BVC] Tentative pour Akdital (ISIN: MA0000012551)
+13:59:12 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:59:12 [WARNING]     [MS/ratios] Pas de HTML après retries
+13:59:15 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fs2m-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:15 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fs2m-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:17 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fs2m-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:19 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:19 [INFO]     [BVC] Tentative pour S2M (ISIN: MA0000011785)
+13:59:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010720&render=true "HTTP/1.1 404 Not Found"
+13:59:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011413&render=true "HTTP/1.1 404 Not Found"
+13:59:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010530&render=true "HTTP/1.1 404 Not Found"
+13:59:22 [INFO] 🔍 Scraping Jet Contractors (JET)...
+13:59:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012551&render=true "HTTP/1.1 404 Not Found"
+13:59:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIC-INDUSTRIES-6498443%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:59:25 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:59:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011785&render=true "HTTP/1.1 404 Not Found"
+13:59:32 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:59:33 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:59:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Finvolys-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:38 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Finvolys-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:40 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Finvolys-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:42 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:42 [INFO]     [BVC] Tentative pour Involys (ISIN: MA0000011454)
+13:59:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010720&render=true "HTTP/1.1 404 Not Found"
+13:59:42 [INFO] 🔍 Scraping TGCC (TGC)...
+13:59:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011454&render=true "HTTP/1.1 499 unknown"
+13:59:43 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011454&render=true "HTTP/1.1 499 unknown"
+13:59:43 [INFO] 🔍 Scraping Stroc Industrie (STR)...
+13:59:49 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+13:59:50 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+13:59:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011413&render=true "HTTP/1.1 404 Not Found"
+13:59:52 [INFO] 🔍 Scraping Med Paper (MED)...
+13:59:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsothema-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:54 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsothema-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:57 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+13:59:58 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+13:59:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fsothema-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+13:59:59 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+13:59:59 [INFO]     [BVC] Tentative pour Sothema (ISIN: MA0000010704)
+14:00:15 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+14:00:16 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTGCC-S-A-130096956%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+14:00:16 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+14:00:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTROC-INDUSTRIE-6498445%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+14:00:18 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+14:00:18 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMED-PAPER-6498446%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+14:00:18 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMED-PAPER-6498446%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+14:00:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012551&render=true "HTTP/1.1 500 Internal Server Error"
+14:00:20 [INFO] 🔍 Scraping Risma (RIS)...
+14:00:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010704&render=true "HTTP/1.1 404 Not Found"
+14:00:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTROC-INDUSTRIE-6498445%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+14:00:24 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTROC-INDUSTRIE-6498445%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+14:00:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011785&render=true "HTTP/1.1 404 Not Found"
+14:00:24 [INFO]     [CACHE] Delta Holding chargé (0j)
+14:00:24 [INFO] 🔍 Scraping Nexans Maroc (NEX)...
+14:00:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRISMA-6498447%2Ffinancials%2F&render=false "HTTP/1.1 499 unknown"
+14:00:44 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRISMA-6498447%2Ffinancials%2F&render=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 1
+14:00:49 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+14:00:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTROC-INDUSTRIE-6498445%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+14:00:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FNEXANS-MAROC-6498448%2Ffinancials%2F&render=false "HTTP/1.1 200 OK"
+14:00:53 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+14:00:53 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+14:00:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010704&render=true "HTTP/1.1 404 Not Found"
+14:00:56 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+14:00:56 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+14:00:57 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+14:01:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FSTROC-INDUSTRIE-6498445%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:01:06 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:01:07 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+14:01:08 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+14:01:08 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+14:01:09 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+14:01:09 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:01:11 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:01:16 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+14:01:16 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+14:01:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIC-INDUSTRIES-6498443%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:01:17 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:01:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FNEXANS-MAROC-6498448%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+14:01:19 [WARNING]     [MS/financials] Pas de table (cookie wall?), retry...
+14:01:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIC-INDUSTRIES-6498443%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+14:01:23 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FAFRIC-INDUSTRIES-6498443%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+14:01:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+14:01:23 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FJET-CONTRACTORS-6498444%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+14:01:23 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:01:26 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FNEXANS-MAROC-6498448%2Ffinancials%2F&render=true "HTTP/1.1 499 unknown"
+14:01:26 [WARNING]     [MS/financials] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FNEXANS-MAROC-6498448%2Ffinancials%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 3
+14:01:27 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+14:01:28 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fjet-contractors-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:01:28 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:01:30 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fjet-contractors-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+14:01:30 [WARNING]     [investing] Tentative 2 échouée pour Jet Contractors: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fjet-contractors-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+14:01:34 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fjet-contractors-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:01:34 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:01:34 [INFO]     [BVC] Tentative pour Jet Contractors (ISIN: MA0000011876)
+14:01:34 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FNEXANS-MAROC-6498448%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:01:34 [WARNING]     [MS/financials] Exception timed out sur tentative 2
+14:01:35 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:01:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTGCC-S-A-130096956%2Ffinancials%2F&render=true "HTTP/1.1 200 OK"
+14:01:45 [WARNING]     [MS/financials] aucune donnée parsée (bot-check probable)
+14:01:54 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTGCC-S-A-130096956%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:01:54 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:01:55 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+14:01:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTGCC-S-A-130096956%2Fratios%2F&render=true "HTTP/1.1 499 unknown"
+14:01:59 [WARNING]     [MS/ratios] Exception Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTGCC-S-A-130096956%2Fratios%2F&render=true'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499 sur tentative 2
+14:02:00 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+14:02:00 [WARNING]     [MS/financials] Pas de HTML après retries
+14:02:05 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMED-PAPER-6498446%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:02:06 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:02:16 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+14:02:16 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:02:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fafric-industries-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:20 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:22 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fafric-industries-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:22 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fafric-industries-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:24 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:24 [INFO]     [BVC] Tentative pour Afric Industries (ISIN: MA0000010597)
+14:02:24 [WARNING]     [MS/ratios] Exception timed out sur tentative 2
+14:02:25 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011876&render=true "HTTP/1.1 404 Not Found"
+14:02:26 [WARNING]     [MS/financials] Exception timed out sur tentative 3
+14:02:26 [WARNING]     [MS/financials] Pas de HTML après retries
+14:02:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FTGCC-S-A-130096956%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+14:02:32 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:02:36 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftgcc-sa-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:36 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRISMA-6498447%2Fratios%2F&render=false "HTTP/1.1 200 OK"
+14:02:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011876&render=true "HTTP/1.1 404 Not Found"
+14:02:38 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftgcc-sa-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:38 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:38 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:02:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftgcc-sa-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:40 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:40 [INFO]     [BVC] Tentative pour TGCC (ISIN: MA0000012470)
+14:02:40 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012470&render=true "HTTP/1.1 499 unknown"
+14:02:42 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010597&render=true "HTTP/1.1 404 Not Found"
+14:02:45 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FMED-PAPER-6498446%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+14:02:46 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:02:48 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+14:02:48 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:02:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstroc-industrie-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:53 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:55 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstroc-industrie-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:02:55 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:02:57 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstroc-industrie-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+14:02:57 [WARNING]     [investing] Tentative 3 échouée pour Stroc Industrie: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fstroc-industrie-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+14:02:57 [INFO]     [BVC] Tentative pour Stroc Industrie (ISIN: MA0000012155)
+14:02:58 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010597&render=true "HTTP/1.1 404 Not Found"
+14:03:16 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+14:03:16 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:03:20 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRISMA-6498447%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+14:03:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fnexans-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:03:21 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:03:21 [WARNING]     [MS/ratios] Pas de table (cookie wall?), retry...
+14:03:23 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fnexans-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:03:23 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:03:24 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fnexans-maroc-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:03:24 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:03:24 [INFO]     [BVC] Tentative pour Nexans Maroc (ISIN: MA0000010589)
+14:03:36 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012470&render=true "HTTP/1.1 500 Internal Server Error"
+14:03:39 [WARNING]     [MS/ratios] Exception timed out sur tentative 3
+14:03:39 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:03:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmed-paper-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:03:44 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:03:46 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmed-paper-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:03:46 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:03:47 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmed-paper-financial-summary&render=true&country_code=ma "HTTP/1.1 499 unknown"
+14:03:47 [WARNING]     [investing] Tentative 3 échouée pour Med Paper: Client error '499 unknown' for url 'http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fmed-paper-financial-summary&render=true&country_code=ma'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/499
+14:03:47 [INFO]     [BVC] Tentative pour Med Paper (ISIN: MA0000010548)
+14:03:53 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012155&render=true "HTTP/1.1 500 Internal Server Error"
+14:03:59 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010589&render=true "HTTP/1.1 404 Not Found"
+14:04:04 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010548&render=true "HTTP/1.1 404 Not Found"
+14:04:12 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.marketscreener.com%2Fquote%2Fstock%2FRISMA-6498447%2Fratios%2F&render=true "HTTP/1.1 200 OK"
+14:04:13 [WARNING]     [MS/ratios] aucune donnée parsée (bot-check probable)
+14:04:17 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Frisma-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:04:17 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:04:19 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Frisma-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:04:19 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:04:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Frisma-financial-summary&render=true&country_code=ma "HTTP/1.1 403 Forbidden"
+14:04:21 [WARNING]     [investing] 403 (Clé invalide ou épuisée). Rotation...
+14:04:21 [INFO]     [BVC] Tentative pour Risma (ISIN: MA0000011264)
+14:04:21 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010548&render=true "HTTP/1.1 404 Not Found"
+14:04:31 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=bdad11266eccba7bb68d2eca31519f98&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000012155&render=true "HTTP/1.1 404 Not Found"
+14:04:44 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=cd00fd5f84c41301ab273ca416288dd4&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000010589&render=true "HTTP/1.1 404 Not Found"
+14:04:52 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=23038fa082ba94b051df9a224bd1409b&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011264&render=true "HTTP/1.1 404 Not Found"
+14:05:43 [INFO] HTTP Request: GET http://api.scraperapi.com?api_key=d17cefae0ab0ddba17f6a1efd3279459&url=https%3A%2F%2Fwww.casablanca-bourse.com%2Ffr%2Fbourse%2Fsociete-emetteur%2Finformations-emetteur%2Findicateurs-financiers%3Fisin%3DMA0000011264&render=true "HTTP/1.1 404 Not Found"
